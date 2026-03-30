@@ -1,0 +1,8 @@
+# Chặn tuyệt đối thư mục venv
+**/venv/
+venv/
+
+# Chặn các file rác khác
+__pycache__/
+*.py[cod]
+.vscode/
